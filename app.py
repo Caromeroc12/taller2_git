@@ -21,7 +21,18 @@ app.config.suppress_callback_exceptions = True
 
 # Load data from csv
 def load_data():
-    # To do: Completar la función 
+# 1. Cargar el dataset
+    df = pd.read_csv('datos_energia.csv')
+    
+    # 2. Tomar la primera columna como la fecha
+    col_fecha = df.columns[0]
+    
+    # 3. Convertir a datetime y establecer como índice
+    df[col_fecha] = pd.to_datetime(df[col_fecha])
+    df.set_index(col_fecha, inplace=True)
+    
+    # 4. Retornar el DataFrame procesado
+    return df
     
 
 # Cargar datos
