@@ -255,3 +255,5 @@ if __name__ == "__main__":
 
 # Modificación desde rama auxiliar
 # Nuevo cambio
+
+# Aporte de Alejandro Mesa - colaboracion taller 2
